@@ -204,7 +204,7 @@ This host has **`doca-all`**, so host vs BF-Bundle is Level 2. NVIDIA’s text:
 </tr>
 <tr>
 <td>Live: DOCA-Host 3.4.0 (<code>doca-all</code>) + DPU 2.6.0</td>
-<td><strong>No.</strong> 2.6.0 is January 2024 — outside the 3.x Oct–Jul cycle</td>
+<td><strong>No.</strong> 2.6.0 is January 2024 — outside the annual cycle that contains 3.4/3.5</td>
 </tr>
 <tr>
 <td>DOCA-Host 3.4.0 + BF-Bundle 3.4.0</td>
