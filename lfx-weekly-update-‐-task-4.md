@@ -90,11 +90,6 @@ NVIDIA does **not** require the two sides to be the same minor version in every 
 | DOCA-Host: OTHER profiles (Networking, **All**) | BF-Bundle   | **Level 2 – Limited** |
 
 
-This host has **`doca-all`**, so host vs BF-Bundle is Level 2. NVIDIA’s text:
-
-```
-Compatibility is guaranteed for all releases within a single annual cycle (October through July).
-The July release is fully compatible with the preceding April, January, and October releases of the same cycle. However, it may not be compatible with the next October release.(to be checked)
 ```
 
 
