@@ -164,9 +164,9 @@ DOCA_2.6.0_BSP_4.6.0_Ubuntu_22.04-5.24-01.prod
 </tr>
 </table>
 
-Expected: `/etc/mlnx-release` identifies the BF-Bundle. `bfver` / `flint` on the DPU should match that BSP.
 
-Problems: the 2026-09-09 host probe did not continue into the DPU `ssh`. Host `ethtool` firmware 32.40.1000 is the ConnectX-7 NIC firmware seen from `dh5`. Planned OOB address 172.22.3.5 does not answer from the VPN.
+
+Problems: . Planned OOB address 172.22.3.5 does not answer from the VPN.
 
 ---
 
@@ -196,10 +196,6 @@ NVIDIA does **not** require the two sides to be the same minor version in every 
 
 This host has **`doca-all`**, so host vs BF-Bundle is Level 2. NVIDIA’s text:
 
-```
-Compatibility is guaranteed for all releases within a single annual cycle (October through July).
-The July release is fully compatible with the preceding April, January, and October releases of the same cycle. However, it may not be compatible with the next October release.
-```
 
 <table>
 <tr>
