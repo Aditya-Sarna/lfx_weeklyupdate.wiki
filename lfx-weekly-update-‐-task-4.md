@@ -334,13 +334,4 @@ Problems: the rshim service was not running until started. Planned LAN `172.22.3
 
 ---
 
-## doca_dma_copy
-
-Not run.
-
-NVIDIA documents the application under `/opt/mellanox/doca/applications/dma_copy/` ([DOCA 3.4 DMA Copy](https://networking-docs.nvidia.com/doca/archive/3-4-0/doca-dma-copy-application-guide)). Build on host and DPU; start the DPU side first. PCI addresses must be the live BDFs from `lspci` / `mst`.
-
-Expected: DPU opens the comm channel; host copies a file using DMA.
-
-Problems: host SDK is 3.4 and DPU image is 2.6, so a cross-version run may fail. I have not confirmed the sample tree on the DPU.
 
