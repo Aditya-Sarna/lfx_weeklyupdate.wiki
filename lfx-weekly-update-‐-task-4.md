@@ -330,7 +330,7 @@ Expected: ping and SSH over rshim.
 
 Result: ping succeeds. SSH succeeds. The DPU prompt is `ubuntu@localhost`. Inventory lists `bf3` as `ansible_user=root` at 172.22.3.5; that address does not answer. The working login is `ubuntu` over rshim.
 
-Problems: the rshim service was not running until started. Planned LAN `172.22.3.5` is unused.
+
 
 ---
 
