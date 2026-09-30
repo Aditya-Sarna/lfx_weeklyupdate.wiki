@@ -39,16 +39,15 @@ Not required for this task. Recaptured the same day: `ssh root@172.22.222.2` →
 ## Addresses used
 
 
-| Connection             | Address       | Interface          | User               |
-| ---------------------- | ------------- | ------------------ | ------------------ |
-| Dell host (Ubuntu)     | 172.22.1.5    | `eno12399np0`      | `root`             |
-| Dell iDRAC             | 172.22.2.5    | iDRAC BMC          | `root`             |
-| BlueField-3 OS (VPN)   | 172.22.222.3  | DPU `oob_net0`     | `ubuntu`           |
-| BlueField-3 OS (rshim) | 192.168.100.2 | host `tmfifo_net0` | `ubuntu`           |
-| BlueField-3 BMC        | 172.22.222.2  | card BMC           | `root` (`dpu-bmc`) |
-| Planned DPU OS         | 172.22.3.5    | —                  | not assigned       |
-| Planned DPU BMC        | 172.22.4.5    | —                  | not assigned       |
-| Old host IP            | 172.22.222.14 | —                  | down               |
+| Role | Address | Path |
+| --- | --- | --- |
+| DH5 OS | 172.22.1.5 | host management (`eno12399np0`), `root` |
+| DH5 iDRAC / BMC | 172.22.2.5 | hardware management, `root` |
+| BF3 BMC | 172.22.222.2 | hardware management, `root` (`dpu-bmc`) |
+| BF3 Ubuntu | 172.22.222.3 | SSH via OOB (`oob_net0`), `ubuntu` |
+| BF3 Ubuntu via rshim | 192.168.100.2 | SSH via PCIe (`tmfifo_net0`), `ubuntu` |
+| BF3 `enp3s0f0s0` | 172.16.3.26 | data network |
+| BF3 `enp3s0f1s0` | 172.16.3.139 | data network |
 
 
 
@@ -61,4 +60,3 @@ Not required for this task. Recaptured the same day: `ssh root@172.22.222.2` →
 4. From dh5, the second path: `ssh ubuntu@192.168.100.2`.
 5. Host down: `ssh root@172.22.2.5`, then Virtual Console as `root`.
 6. Card BMC: `ssh root@172.22.222.2`.
-
