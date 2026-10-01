@@ -98,7 +98,6 @@ On `root@dh5` (`172.22.1.5`).
 6. `cat /dev/rshim0/misc` until `DPU is ready`.
 7. `ip link set tmfifo_net0 up`; `ip addr add 192.168.100.1/30 dev tmfifo_net0`; `ping 192.168.100.2`; `ssh ubuntu@192.168.100.2`. Also check OOB `ssh ubuntu@172.22.222.3`.
 
-I have not run steps 5–6. I am not flashing without agreement.
 
 ## Verify OS, DOCA, firmware
 
