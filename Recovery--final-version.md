@@ -291,7 +291,7 @@ If the host clock is off: `sudo timedatectl set-ntp true` then `sudo systemctl r
 
 ---
 
-## 12. Troubleshooting (symptoms I actually hit)
+## 12. Troubleshooting 
 
 | Symptom | Fix |
 | --- | --- |
